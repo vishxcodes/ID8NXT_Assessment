@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+*.tsbuildinfo
+server/data/mongo/
+server/data/mongo.log*
+.env
+.env.*
+!.env.example
+.DS_Store
